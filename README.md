@@ -6,4 +6,4 @@
 
 Funniest one-line excuse for forgetting to reply
 
-> Work in progress — final line coming soon.
+> Sorry, I typed 'on my way' at 6:42, never hit send, then spent two days annoyed you hadn't replied to the message still sitting in my drafts.
